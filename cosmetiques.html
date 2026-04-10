@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue Cosmétiques</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon"type="image/png" href="favicon.png">
+</head>
+<body class="bg-gray-50 pb-20">
+
+    <header class="p-4 bg-white shadow-sm flex items-center justify-between sticky top-0 z-50">
+        <a href="index.html" class="text-indigo-600 font-bold"><i class="fas fa-arrow-left"></i> Retour</a>
+        <h1 class="text-xl font-bold">Rayon Cosmétiques et Sports</h1>
+        <div class="text-indigo-600 font-bold">
+            <i class="fas fa-shopping-basket"></i> <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260301-WA0002.jpg" alt="Crème" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Élastique de fitness / Pédalier de résistance : Un accessoire de sport avec poignées et cale-pieds pour les exercices d'étirement et de tonification.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Crème Hydratante', 0, 'https://ibb.co/xq0v0PFW')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260301-WA0004.jpg" alt="Savon" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Sérum de croissance capillaire : Un produit anti-chute (souvent à base de gingembre ou d'huiles essentielles) pour stimuler la repousse des cheveux.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Savon Noir', 0, 'https://ibb.co/KzXkCfC2')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0091.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Genouillère de compression (Bleue) : Un bandage élastique pour soutenir l'articulation du genou pendant le sport.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/Xky49b09')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+         <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0092.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Bandes de protection poignet/cheville : Des bandes élastiques rayées pour le maintien articulaire.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/qLcYBFcY')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0093.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Genouillère articulée / Support de genou (Vert) : Un modèle plus robuste pour le maintien ligamentaire.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/Q770ghQP')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0095.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Genouillère à sangles ajustables : Une variante avec des bandes velcro pour régler la compression.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/h1TwgsSj')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+         <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0096.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Genouillère de sport (modèle standard) , pour la protection quotidienne.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/KSghVPn')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0101.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">Soutien-gorge adhésif invisible (Bra push-up) : Un accessoire de lingerie en silicone, sans bretelles ni attaches dorsales.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/rKGMm6zn')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0108.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">  kit d'hygiène buccale (</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/wr3s2VZv')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+         <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260401-WA0109.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Râpe à pieds électrique : Un appareil pour éliminer les callosités et la peau morte des talons.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/9kmBCQYK')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260404-WA0052.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">​Gummies au Collagène : Des compléments alimentaires sous forme de bonbons pour la peau et les cheveux.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/Q3bbNrM7')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+         <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260404-WA0053.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">Thé Détox / Cure minceur : Un programme de 14 jours (Tea Detox) pour la digestion et la perte de poids.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/N2ZgRQWg')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+         <div class="bg-white rounded-lg shadow p-3 flex flex-col justify-between">
+            <img src="IMG-20260405-WA0001.jpg" alt="Huile" class="rounded-md mb-2 h-40 object-cover">
+            <h3 class="font-semibold text-sm">huille de soins pour les yeux : Un soin spécifique pour l'entourage des yeux, avec des ingrédients hydratants et anti-âge.</h3>
+            <p class="text-indigo-600 font-bold text-lg">Cliquer sur Ajouter pour commander</p>
+            <button onclick="addToCart('Huile de Coco', 0, 'https://ibb.co/BHHKSKGc')" class="mt-2 w-full bg-indigo-100 text-indigo-700 py-1 rounded-md hover:bg-indigo-600 hover:text-white transition">
+                + Ajouter
+            </button>
+        </div>
+        
+
+
+    </main>
+
+    <div id="btn-whatsapp" class="fixed bottom-6 right-6 hidden">
+        <button onclick="sendWhatsApp()" class="bg-green-500 text-white p-4 rounded-full shadow-2xl flex items-center space-x-2 animate-bounce">
+            <i class="fab fa-whatsapp text-2xl"></i>
+            <span class="font-bold">Commander (<span id="cart-total">0</span> FCFA)</span>
+        </button>
+    </div>
+
+    <script>
+    let cart = [];
+let total = 0;
+
+function addToCart(name, price, image) {
+    cart.push({name, price, image}); 
+    total += price;
+    updateUI();
+}
+
+function updateUI() {
+    // On met à jour le compteur s'il existe
+    let countEl = document.getElementById('cart-count');
+    if(countEl) countEl.innerText = cart.length;
+
+    // On met à jour le total
+    let totalEl = document.getElementById('cart-total');
+    if(totalEl) totalEl.innerText = total;
+    
+    // On affiche le bouton WhatsApp si le panier n'est pas vide
+    let btnWhatsApp = document.getElementById('btn-whatsapp');
+    if (btnWhatsApp && cart.length > 0) {
+        btnWhatsApp.classList.remove('hidden');
+        btnWhatsApp.style.display = "flex"; // Force l'affichage au cas où
+    }
+}
+
+function sendWhatsApp() {
+    var phoneNumber = "2290166532253";
+    var message = "Bonjour, je souhaite commander :\n\n";
+
+    // On utilise une boucle simple avec concaténation (+)
+    for (var i = 0; i < cart.length; i++) {
+        var item = cart[i];
+        message = message + (i + 1) + ". " + item.name + "\n";
+        message = message + "Prix: " + item.price + " FCFA\n";
+        message = message + "Photo: " + item.image + "\n\n";
+    }
+
+    message = message + "Total à payer: " + total + " FCFA\n\nMerci de me confirmer la disponibilité.";
+
+    var encodedMessage = encodeURIComponent(message);
+    var finalURL = "https://wa.me/" + phoneNumber + "?text=" + encodedMessage;
+    
+    window.open(finalURL, "_blank");
+}
+    </script>
+
+</body>
+</html>

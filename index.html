@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Boutique - Accueil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon"type="image/png" href="favicon.png">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-600">D-LAND MALL</h1>
+            <div class="space-x-4">
+                <a href="index.html" class="hover:text-indigo-600">Accueil</a>
+                <a href="maison.html" class="hover:text-indigo-600">Boutique</a>
+                <i class="fas fa-shopping-cart text-xl relative">
+                    <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full px-1">0</span>
+                </i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-indigo-600 text-white py-16 px-4 text-center">
+        <h2 class="text-4xl font-extrabold mb-4">L'utile chez nous </h2>
+        <p class="text-lg opacity-90">Commandez vos articles préférés via WhatsApp.</p>
+    </header>
+
+    <section id="categories" class="container mx-auto py-12 px-4">
+    <h3 class="text-2xl font-bold mb-8 text-center uppercase tracking-widest">Nos Univers</h3>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-20"  >
+
+        <a href="equipement.html" class="group bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 transform transition hover:-translate-y-2 hover:shadow-2xl">
+            <div class="h-48 bg-blue-100 flex items-center justify-center group-hover:bg-blue-200 transition">
+                <i class="fas fa-broom text-5xl text-blue-500"></i>
+            </div>
+            <div class="p-6">
+                <h4 class="text-xl font-semibold mb-2">Technologies & Equipement</h4>
+                <p class="text-gray-600 text-sm mb-4">Apareils et instruments divers.</p>
+                <span class="text-blue-500 font-bold flex items-center">
+                    Voir les produits <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                </span>
+            </div>
+        </a>
+
+        <a href="cosmetiques.html" class="group bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 transform transition hover:-translate-y-2 hover:shadow-2xl">
+            <div class="h-48 bg-teal-100 flex items-center justify-center group-hover:bg-teal-200 transition">
+                <i class="fas fa-shower text-5xl text-teal-500"></i>
+            </div>
+            <div class="p-6">
+                <h4 class="text-xl font-semibold mb-2">Cosmétiques & Sport</h4>
+                <p class="text-gray-600 text-sm mb-4">Produits de beauté & Soins personels.</p>
+                <span class="text-teal-500 font-bold flex items-center">
+                    Voir les produits <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                </span>
+            </div>
+        </a>
+
+        <a href="maison.html" class="group bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 transform transition hover:-translate-y-2 hover:shadow-2xl">
+            <div class="h-48 bg-orange-100 flex items-center justify-center group-hover:bg-orange-200 transition">
+                <i class="fas fa-utensils text-5xl text-orange-500"></i>
+            </div>
+            <div class="p-6">
+                <h4 class="text-xl font-semibold mb-2">Maison & Quotidient</h4>
+                <p class="text-gray-600 text-sm mb-4">Ustensiles et accessoires.</p>
+                <span class="text-orange-500 font-bold flex items-center">
+                    Voir les produits <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                </span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+    <footer class="bg-gray-900 text-white py-8 text-center mt-12">
+        <p>&copy; 2026 Boutique WhatsApp - Tous droits réservés.</p>
+        <div class="mt-4 flex justify-center space-x-6">
+            <a href="https://wa.me/2290166532253" target="_blank" class="text-green-400 hover:text-green-300"><i class="fab fa-whatsapp"></i> Contactez-nous</a>
+        </div>
+    </footer>
+
+</body>
+</html>
